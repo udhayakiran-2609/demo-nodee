@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: demo-nodee
+
+  labels:
+    backstage.io/kubernetes-id: demo-nodee
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: demo-nodee
+
+  template:
+    metadata:
+      labels:
+        app: demo-nodee
+        backstage.io/kubernetes-id: demo-nodee
+
+    spec:
+      containers:
+        - name: demo-nodee
+
+          image: us-central1-docker.pkg.dev/backstage-prod/apps/demo-nodee:latest
+
+          ports:
+            - containerPort: 3000

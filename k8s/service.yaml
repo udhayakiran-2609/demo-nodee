@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: demo-nodee
+  labels:
+    backstage.io/kubernetes-id: demo-nodee
+
+spec:
+  selector:
+    app: demo-nodee
+
+  ports:
+    - port: 80
+      targetPort: 3000
+
+  type: ClusterIP

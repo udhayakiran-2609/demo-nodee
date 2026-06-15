@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-nodee
+  description: demo-nodee
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: github.com?owner=udhayakiran-2609&repo=demo-nodee
+    backstage.io/kubernetes-id: demo-nodee
+  tags:
+    - nodejs
+    - cloud-run
+spec:
+  type: service
+  lifecycle: production
+  owner: group:default/demo-nodee
+  system: default
